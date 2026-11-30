@@ -1,0 +1,10 @@
+step,rows
+"Raw rows (all 311 requests created 1-31 March 2024, pulled from the NYC Open Data API)",266667
+Duplicate unique_key values,0
+Created dates outside March 2024,0
+"Closed before created (impossible; excluded from response-time stats, kept in volume counts)",100
+No closed date yet (still open; excluded from response-time stats),3717
+"Borough ""Unspecified"" (kept, excluded from borough comparisons)",216
+Missing ZIP code (kept; ZIP not used),3577
+"Channel ""UNKNOWN"" (kept as its own value)",24457
+Requests used for response-time analysis,262850
